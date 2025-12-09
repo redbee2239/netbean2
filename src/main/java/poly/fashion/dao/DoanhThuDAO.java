@@ -1,13 +1,10 @@
-/*
- * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
- * Click nbfs://nbhost/SystemFileSystem/Templates/Classes/Interface.java to edit this template
- */
 package poly.fashion.dao;
 
-/**
- *
- * @author Admin
- */
-public interface DoanhThuDAO {
-    
+import java.util.Date;
+import java.util.List;
+import poly.fashion.entity.DoanhThu;
+
+public interface DoanhThuDAO{
+    List<DoanhThu.ByCategory> getByCategory(Date begin, Date end);
+    List<DoanhThu.ByUser> getByUser(Date begin, Date end);
 }

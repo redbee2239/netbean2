@@ -1,13 +1,19 @@
-/*
- * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
- * Click nbfs://nbhost/SystemFileSystem/Templates/Classes/Interface.java to edit this template
- */
 package poly.fashion.dao;
 
-/**
- *
- * @author Admin
- */
+import java.util.List;
+import poly.fashion.entity.SanPham;
+
 public interface SanPhamDAO {
-    
+
+    SanPham create(SanPham entity);
+
+    void update(SanPham entity);
+
+    void deleteById(String id);
+
+    List<SanPham> findAll();
+
+    SanPham findById(String id);
+
+    List<SanPham> findByCategoryId(String categoryId);
 }

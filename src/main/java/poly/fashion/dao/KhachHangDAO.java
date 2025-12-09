@@ -4,10 +4,15 @@
  */
 package poly.fashion.dao;
 
+import java.util.List;
+import poly.fashion.entity.KhachHang;
+
 /**
  *
- * @author Admin
+ * @author hp user
  */
-public interface KhachHangDAO {
-    
+public interface KhachHangDAO extends CrudDAO<KhachHang, String> {
+   public List<KhachHang> selectAll();
+   List<KhachHang> selectByPhone(String phone);
+
 }
